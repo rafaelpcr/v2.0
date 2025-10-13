@@ -1,0 +1,48 @@
+{
+  "camera_settings": {
+    "frame_width": 320,
+    "frame_height": 240,
+    "min_confidence": 0.4,
+    "interaction_threshold": 0.5,
+    "frame_skip": 3
+  },
+  "logic_settings": {
+    "cooldown_seconds": 1.5
+  },
+  "smoothing_settings": {
+    "enabled": true,
+    "alpha": 0.6
+  },
+  "product_zones": [
+    {
+      "id": 1,
+      "name": "Produto A",
+      "x": 40,
+      "y": 60,
+      "width": 90,
+      "height": 70,
+      "min_interaction_time": 1.0,
+      "max_interaction_time": 8.0,
+      "sensitivity": 0.35,
+      "price": 0.0
+    },
+    {
+      "id": 2,
+      "name": "Produto B",
+      "x": 150,
+      "y": 60,
+      "width": 90,
+      "height": 70,
+      "min_interaction_time": 1.0,
+      "max_interaction_time": 8.0,
+      "sensitivity": 0.35,
+      "price": 0.0
+    }
+  ],
+  "detection_settings": {
+    "arm_keypoints": [7, 8, 9, 10],
+    "hand_keypoints": [9, 10],
+    "use_hand_only": true,
+    "require_both_hands": false
+  }
+}
